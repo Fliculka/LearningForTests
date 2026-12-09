@@ -1,0 +1,38 @@
+.card {
+    background-color: rgb(26, 26, 26);
+    box-sizing: border-box;
+    max-width: 15rem;
+    padding: 0.5rem;
+    gap: 5px;
+    display: flexbox;
+    margin: auto;
+    vertical-align: top;
+    border-radius: 1rem;
+
+    color: aliceblue;
+    box-shadow: 10px 10px 20px black;
+    box-shadow: inset 0px 0px 20px rgb(241, 249, 255, 10%);
+    h2 {
+        line-height: 0px;
+    }
+    padding-bottom: 2.5em;
+}
+.cards {
+    display: flex;
+}
+header {
+    color: aliceblue;
+    display: flexbox;
+    margin: auto;
+    text-align: center;
+    background-color: rgb(26, 26, 26);
+    box-sizing: border-box;
+    max-width: 70%;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+}
+.body {
+    background-image: url(BlackHole.png);
+    background-size:cover;
+}
