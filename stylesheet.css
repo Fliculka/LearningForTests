@@ -24,6 +24,9 @@
         line-height: 0px;
     }
     padding-bottom: 2.5em;
+    p {
+        font-style: oblique;
+    }
 }
 .cards {
     vertical-align: top;
@@ -58,9 +61,9 @@ footer a,i {
 .orangeOnHover:hover {
     color: #e86900;
     animation: fa-jello 1s;
-}
-foote:hover {
-    animation: fa-bell 1s;
+    h2 {
+        text-decoration: underline 3px #e86900;
+    }
 }
 footer {
     text-align: right;
