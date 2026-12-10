@@ -82,3 +82,6 @@ footer {
         text-decoration: underline 1px rgb(240, 248, 255);
     }
 }
+.image {
+    max-height: 300px;
+}
