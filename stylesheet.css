@@ -68,3 +68,17 @@ footer a,i {
 footer {
     text-align: right;
 }
+.Fyzika {
+    padding: 2rem;
+    font-family: Cascadia Code;
+    Background-color: rgb(26, 26, 26);
+    color: rgb(240, 248, 255);
+    background-size: cover;
+
+    h2 {
+        text-decoration: underline 3px rgb(240, 248, 255);
+    }
+    h3 {
+        text-decoration: underline 1px rgb(240, 248, 255);
+    }
+}
