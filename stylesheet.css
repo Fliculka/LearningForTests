@@ -85,3 +85,11 @@ footer {
 .image {
     max-height: 300px;
 }
+.posledni {
+    padding-bottom: 2rem;
+    border-bottom: solid 1px rgb(240, 248, 255, 50%);
+}
+.italics {
+    font-style: italic;
+    color: rgb(240, 248, 255, 50%);
+}
