@@ -1,11 +1,9 @@
-
 .cascadia-code{
   font-family: "Cascadia Code", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
 }
-
 .card {
     background-color: rgb(26, 26, 26);
     box-sizing: border-box;
@@ -60,7 +58,7 @@ footer a,i {
 }
 .orangeOnHover:hover {
     color: #e86900;
-    animation: fa-jello 1s;
+    box-shadow: 0px 0px 20px #e8690050;
     h2 {
         text-decoration: underline 3px #e86900;
     }
@@ -74,7 +72,6 @@ footer {
     Background-color: rgb(26, 26, 26);
     color: rgb(240, 248, 255);
     background-size: cover;
-
     h2 {
         text-decoration: underline 3px rgb(240, 248, 255);
     }
@@ -92,4 +89,15 @@ footer {
 .italics {
     font-style: italic;
     color: rgb(240, 248, 255, 50%);
+}
+button {
+   font-family: "Cascadia Code", sans-serif;
+   border:rgb(240, 248, 255, 50%) solid 5px;
+   border-radius: 5px;
+   box-shadow: 1px 1px 10px black;
+}
+button:hover {
+    background-color: #e86900;
+    border-color: #e86900;
+
 }
