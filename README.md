@@ -1,5 +1,9 @@
 # LearningForTests
 
+## LINK
+
+https://byebyeexams.netlify.app
+
 ## WHY THIS PROJECT
 
 well, I wanted to make a place that would make it easier for my classmates to learn for the upcoming exams, so this lil site has everything (+-) what we should need.
