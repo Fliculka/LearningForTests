@@ -22,3 +22,10 @@ That's basically it. Some theory on perfect gas and some practice.
 ## AI?
 
 no ai has been used for this project. NONE AT ALL!! I WROTE ALL THAT STUFF MYSELF!!!
+
+## WHY SPACE THEMED?
+
+i have no clue tbh. I just like space. Aaand I kinda wanted to draw a black hole....
+
+### Proof it exists:
+<img width="1917" height="963" alt="Snímek obrazovky 2026-12-14 002506" src="https://github.com/user-attachments/assets/f96f2322-ddc7-4bfe-8a0e-8d3ad471050c" />
