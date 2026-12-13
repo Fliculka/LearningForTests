@@ -42,10 +42,14 @@ header {
     border-radius: 1rem;
     margin-bottom: 1rem;
 }
+.center {
+    text-align: center;
+}
 .body {
     font-family: Cascadia Code;
-    background-image: url(BlackHole.png);
+    background-image: url(blackHoleArt.png);
     background-size:cover;
+    
 }
 footer a,i {
     text-align: right;
@@ -67,7 +71,7 @@ footer {
     text-align: right;
 }
 .Style {
-    padding: 2rem;
+    padding: 4rem;
     font-family: Cascadia Code;
     Background-color: rgb(26, 26, 26);
     color: rgb(240, 248, 255);
@@ -78,6 +82,9 @@ footer {
     h3 {
         text-decoration: underline 1px rgb(240, 248, 255);
     }
+    p {
+    max-width: 70%;
+}
 }
 .image {
     max-height: 300px;
@@ -100,4 +107,10 @@ button:hover {
     background-color: #e86900;
     border-color: #e86900;
 
+}
+h3 {
+    font-size: 1.5rem;
+}
+h2 {
+    font-size: 2rem;
 }
