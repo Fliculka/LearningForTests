@@ -61,12 +61,33 @@ footer a,i {
     transition: color 0.20s;
 }
 .orangeOnHover:hover {
-    color: #e86900;
-    box-shadow: 0px 0px 20px #e8690050;
+    color: #ff9ceb;
+    box-shadow: 0px 0px 20px #ff9ceb50;
     h2 {
-        text-decoration: underline 3px #e86900;
+        text-decoration: underline 3px #ff9ceb;
     }
 }
+.blueOnHover {
+    transition: color 0.20s;
+}
+.blueOnHover:hover {
+    color: #9cd6ff;
+    box-shadow: 0px 0px 20px #9cd6ff50;
+    h2 {
+        text-decoration: underline 3px #9cd6ff;
+    }
+}
+.greenOnHover {
+    transition: color 0.20s;
+}
+.greenOnHover:hover {
+    color: #9cffb3;
+    box-shadow: 0px 0px 20px #9cffb350;
+    h2 {
+        text-decoration: underline 3px #9cffb3;
+    }
+}
+
 footer {
     text-align: right;
 }
@@ -103,10 +124,13 @@ button {
    border-radius: 5px;
    box-shadow: 1px 1px 10px black;
 }
-button:hover {
-    background-color: #e86900;
-    border-color: #e86900;
-
+.pink:hover {
+    background-color: #ff9ceb;
+    border-color: #ff9ceb;
+}
+.blue:hover {
+    background-color: #9cd6ff;
+    border-color: #9cd6ff;
 }
 h3 {
     font-size: 1.5rem;
