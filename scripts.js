@@ -7,3 +7,6 @@ function ToCestina() {
 function ToSite() {
     window.location.href = "Site.html";
 }
+function ToMatika() {
+    window.location.href = "Matika.html";
+}

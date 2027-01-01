@@ -4,11 +4,14 @@
   font-weight: 400;
   font-style: normal;
 }
+
 .card {
     background-color: rgb(26, 26, 26);
     box-sizing: border-box;
-    max-width: 15rem;
+    width: 20vw;
     padding: 1rem;
+    min-height: 15rem;
+    height: 12vw;
     gap: 5px;
     display: flexbox;
     margin: auto;
@@ -18,18 +21,22 @@
     color: aliceblue;
     box-shadow: 10px 10px 20px black;
     box-shadow: inset 0px 0px 30px rgb(241, 249, 255, 20%);
+
     h2 {
         line-height: 0px;
     }
     padding-bottom: 2.5em;
+
     p {
         font-style: oblique;
     }
 }
+
 .cards {
     vertical-align: top;
     display: flex;
 }
+
 header {
     color: rgb(240, 248, 255);
     display: flexbox;
@@ -42,24 +49,29 @@ header {
     border-radius: 1rem;
     margin-bottom: 1rem;
 }
+
 .center {
     text-align: center;
 }
+
 .body {
     font-family: Cascadia Code;
     background-image: url(blackHoleArt.png);
     background-size:cover;
     
 }
+
 footer a,i {
     text-align: right;
     text-decoration: none;
     color: rgb(240, 248, 255);
     text-shadow: 2px 2px 5px rgb(26, 26, 26) ;
 }
+
 .orangeOnHover {
     transition: color 0.20s;
 }
+
 .orangeOnHover:hover {
     color: #ff9ceb;
     box-shadow: 0px 0px 20px #ff9ceb50;
@@ -67,30 +79,40 @@ footer a,i {
         text-decoration: underline 3px #ff9ceb;
     }
 }
+
 .blueOnHover {
     transition: color 0.20s;
 }
+
 .blueOnHover:hover {
     color: #9cd6ff;
     box-shadow: 0px 0px 20px #9cd6ff50;
+    
     h2 {
         text-decoration: underline 3px #9cd6ff;
     }
 }
+
 .greenOnHover {
     transition: color 0.20s;
 }
+
 .greenOnHover:hover {
     color: #9cffb3;
     box-shadow: 0px 0px 20px #9cffb350;
+    
     h2 {
         text-decoration: underline 3px #9cffb3;
     }
 }
 
 footer {
+    top: 60vh;
     text-align: right;
+    position: fixed;
+    bottom: 0px;
 }
+
 .Style {
     padding: 4rem;
     font-family: Cascadia Code;
@@ -105,39 +127,48 @@ footer {
     }
     p {
     max-width: 70%;
+    }
 }
-}
+
 .image {
     max-height: 300px;
 }
+
 .posledni {
     padding-bottom: 2rem;
     border-bottom: solid 1px rgb(240, 248, 255, 50%);
 }
+
 .italics {
     font-style: italic;
     color: rgb(240, 248, 255, 50%);
 }
+
 button {
    font-family: "Cascadia Code", sans-serif;
    border:rgb(240, 248, 255, 50%) solid 5px;
    border-radius: 5px;
    box-shadow: 1px 1px 10px black;
 }
+
 .pink:hover {
     background-color: #ff9ceb;
     border-color: #ff9ceb;
 }
+
 .blue:hover {
     background-color: #9cd6ff;
     border-color: #9cd6ff;
 }
+
 h3 {
     font-size: 1.5rem;
 }
+
 h2 {
     font-size: 2rem;
 }
+
 .banner {
     background-image: url(SpaceBanner.png);
 }
